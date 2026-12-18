@@ -120,7 +120,7 @@ ${P.projects.map(p => `<article class="proj"><h3>${p.title}</h3><p class="meta">
   ${P.experience.map(e => `<div class="r"><span class="d">${e.when}</span><div><h3>${e.title}</h3><p class="o">${e.org}</p><p>${e.desc}</p></div></div>`).join('')}</div></section>
 
 <section id="education"><h2>Education</h2><div class="rows">
-  ${P.education.map(e => `<div class="r"><span class="d">${e.when}</span><div><h3>${e.title}</h3><p class="o">${e.org}${e.note === 'Expected' ? ', Expected' : `, ${e.note}`}</p></div></div>`).join('')}</div></section>
+  ${P.education.map(e => `<div class="r"><span class="d">${e.when}</span><div><h3>${e.title}</h3><p class="o">${e.org}${e.note === 'Expected' ? ', Expected' : `, ${e.note} ${e.year}`}</p></div></div>`).join('')}</div></section>
 
 <section id="recognition"><h2>Recognition &amp; skills</h2><div class="lists">
   <div><h3>Awards</h3><ul>${P.awards.map(a => `<li>${a}</li>`).join('')}</ul></div>
