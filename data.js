@@ -176,7 +176,7 @@ window.PORTFOLIO = {
     { when: "2020 – 2023", title: "Data Entry Specialist", org: "CEMCOR Comercial, Nicaragua", desc: "Maintained invoices, payments, and expense records; verified data quality and resolved discrepancies for administrative decisions." },
   ],
   education: [
-    { when: "2027", title: "B.S. Computer Science", org: "University of Texas Rio Grande Valley", note: "3.71 GPA | Expected May 2027" },
+    { when: "2027", title: "B.S. Computer Science", org: "University of Texas Rio Grande Valley", note: "3.71 GPA | Expected May" },
     { when: "2025", title: "A.S. Computer Science", org: "Texas Southmost College", note: "Cum Laude" },
   ],
   organizations: [
