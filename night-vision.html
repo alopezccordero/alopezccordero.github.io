@@ -136,7 +136,7 @@ ${box('history', 'focus', `<p style="font:500 20px/1.4 &quot;IBM Plex Sans&quot;
 <section id="history"><h2>Experience</h2>${box('history', 'experience', P.experience.map(e => `<h3>${e.title}</h3><p class="mut">${e.org} · ${e.when}</p><p>${e.desc}</p>`).join(''))}</section>
 
 <section id="education"><h2>Education</h2><div class="two">
-  ${box('history', 'education', P.education.map(e => `<h3>${e.title}</h3><p class="mut">${e.org} · ${e.when} · ${e.note}</p>`).join('') + `<h3 style="margin-top:14px">Organizations</h3><ul class="l">${(P.organizations || []).map(o => `<li>${o}</li>`).join('')}</ul>`)}
+  ${box('history', 'education', P.education.map(e => `<h3>${e.title}</h3><p class="mut">${e.org} · ${e.note} · ${e.when}</p>`).join('') + `<h3 style="margin-top:14px">Organizations</h3><ul class="l">${(P.organizations || []).map(o => `<li>${o}</li>`).join('')}</ul>`)}
   ${box('metric', 'awards', `<ul class="l">${P.awards.map(a => `<li>${a}</li>`).join('')}</ul>`)}
   ${box('project', 'certificates', `<ul class="l">${P.certificates.map(c => `<li>${ext(c.link, c.title)}, ${c.issuer}</li>`).join('')}</ul>`)}
   ${box('project', 'toolkit', Object.entries(P.skills).map(([k, v]) => `<p><b>${k}:</b> ${v.join(', ')}</p>`).join('') + `<p><b>Spoken:</b> ${P.spoken.join(', ')}</p>`)}</div></section>
