@@ -105,7 +105,7 @@ const cmds = {
       (p.media && p.media.length ? `\n<span class="dim">media:</span>` + PortfolioMedia.html(p) : '');
   },
   experience: () => P.experience.map(e => `<span class="dim">${e.when.padEnd(13)}</span><span class="hi">${e.title}</span>\n${' '.repeat(13)}${e.org}\n${' '.repeat(13)}<span class="dim">${e.desc}</span>`).join('\n\n'),
-  education: () => P.education.map(e => `<span class="dim">${e.when}</span>  <span class="hi">${e.title}</span>, ${e.org} <span class="dim">(${e.note})</span>`).join('\n') +
+  education: () => P.education.map(e => `<span class="hi">${e.title}</span>, ${e.org} <span class="dim"> ${e.note} - ${e.when}</span>`).join('\n') +
     `\n\n<span class="hi">awards</span>\n` + P.awards.map(a => `  * ${a}`).join('\n') + 
     `\n\n<span class="hi">organizations</span>\n` + P.organizations.map(a => `  * ${a}`).join('\n') +
     `\n\n<span class="hi">certificates</span>\n` + P.certificates.map(c => `  * <a href="${c.link}" target="_blank" rel="noreferrer">${c.title}</a> <span class="dim">— ${c.issuer}</span>`).join('\n'),
