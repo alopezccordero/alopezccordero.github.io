@@ -185,7 +185,7 @@ window.PORTFOLIO = {
     "Phi Theta Kappa Honor Society: Member, Alpha Mu Chapter"
   ],
   awards: [
-    "UTRGV Dean's List (Fall 2026)",
+    "UTRGV President's List (Fall 2026)",
     "Last Mile Education Award - Lam Research Foundation (Fall 2026)",
     "G.R. and Lidia Ranganath Endowed Scholarship for Engineering and Computer Science (2026–2027)",
     "Phi Theta Kappa Honor Society Scholarship (2025–2027)",
